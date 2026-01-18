@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:smoking",
+    "ingredient": "minecraft:bread",
+    "result": {
+        "id": "minecraft:stick",
+        "components": {
+            "item_model": "template:pan_tostado",
+            "minecraft:custom_name": {
+                "translate": "text.5",
+                "fallback": "Toasted Bread"
+            },
+            "minecraft:food": {
+                "nutrition": 6,
+                "saturation": 8,
+                "can_always_eat": true
+            },
+            "minecraft:consumable": {
+                "consume_seconds": 1,
+                "has_consume_particles": true
+            }
+        }
+    },
+    "experience": 0.2,
+    "cookingtime": 200
+  }
+  

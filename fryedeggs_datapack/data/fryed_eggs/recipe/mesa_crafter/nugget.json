@@ -1,0 +1,28 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "1"
+    ],
+    "key": {
+        "1": "minecraft:cooked_chicken"
+    },
+    "result": {
+        "id": "minecraft:stick",
+        "count": 3,
+        "components": {
+            "minecraft:item_model": "template:nugget",
+            "minecraft:custom_name": {
+                "translate": "text.10",
+                "fallback": "nugget"
+            },
+            "minecraft:food": {
+                "nutrition": 2,
+                "saturation": 3
+            },
+            "minecraft:consumable": {
+                "consume_seconds": 1,
+                "has_consume_particles": true
+            }
+        }
+    }
+}

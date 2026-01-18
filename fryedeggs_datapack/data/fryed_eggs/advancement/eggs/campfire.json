@@ -1,0 +1,27 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:campfire"
+        },
+        "title": {
+            "text": "Campfire",
+            "color": "gold",
+            "bold": true
+        },
+        "description": "",
+        "background": "minecraft:block/furnace_front",
+        "frame": "goal",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "parent": "fryed_eggs:eggs/root",
+    "criteria": {
+        "start_trigger": {
+            "trigger": "minecraft:tick"
+        }
+    },
+    "rewards": {
+        "experience": 1000
+    },
+    "sends_telemetry_event": false
+}

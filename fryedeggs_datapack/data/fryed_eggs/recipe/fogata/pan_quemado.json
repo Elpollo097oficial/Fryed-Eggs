@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:campfire_cooking",
+    "ingredient": "minecraft:bread",
+    "result": {
+        "id": "minecraft:stick",
+        "components": {
+            "item_model": "template:pan_quemado",
+            "minecraft:custom_name": {
+                "translate": "text.4",
+                "fallback": "Burnt Bread"
+            },
+            "minecraft:food": {
+                "nutrition": 3,
+                "saturation": 2,
+                "can_always_eat": true
+            },
+            "minecraft:consumable": {
+                "consume_seconds": 2,
+                "has_consume_particles": true
+            }
+        }
+    },
+    "experience": 0.2,
+    "cookingtime": 500
+  }
+  

@@ -1,0 +1,165 @@
+{
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "template:item/huevo_cocido",
+		"particle": "template:item/huevo_cocido"
+	},
+	"elements": [
+		{
+			"name": "huevo_cocido_0",
+			"from": [7, 0, 0],
+			"to": [9, 16, 1],
+			"faces": {
+				"north": {"uv": [9, 0, 7, 16], "texture": "#0"},
+				"east": {"uv": [8, 0, 9, 16], "texture": "#0"},
+				"south": {"uv": [7, 0, 9, 16], "texture": "#0"},
+				"west": {"uv": [7, 0, 8, 16], "texture": "#0"},
+				"up": {"uv": [7, 0, 9, 1], "texture": "#0"},
+				"down": {"uv": [7, 15, 9, 16], "texture": "#0"}
+			}
+		},
+		{
+			"name": "huevo_cocido_1",
+			"from": [5, 0, 0],
+			"to": [7, 15, 1],
+			"faces": {
+				"north": {"uv": [7, 1, 5, 16], "texture": "#0"},
+				"east": {"uv": [6, 1, 7, 16], "texture": "#0"},
+				"south": {"uv": [5, 1, 7, 16], "texture": "#0"},
+				"west": {"uv": [5, 1, 6, 16], "texture": "#0"},
+				"up": {"uv": [5, 1, 7, 2], "texture": "#0"},
+				"down": {"uv": [5, 15, 7, 16], "texture": "#0"}
+			}
+		},
+		{
+			"name": "huevo_cocido_2",
+			"from": [9, 0, 0],
+			"to": [11, 15, 1],
+			"faces": {
+				"north": {"uv": [11, 1, 9, 16], "texture": "#0"},
+				"east": {"uv": [10, 1, 11, 16], "texture": "#0"},
+				"south": {"uv": [9, 1, 11, 16], "texture": "#0"},
+				"west": {"uv": [9, 1, 10, 16], "texture": "#0"},
+				"up": {"uv": [9, 1, 11, 2], "texture": "#0"},
+				"down": {"uv": [9, 15, 11, 16], "texture": "#0"}
+			}
+		},
+		{
+			"name": "huevo_cocido_3",
+			"from": [4, 1, 0],
+			"to": [5, 14, 1],
+			"faces": {
+				"north": {"uv": [5, 2, 4, 15], "texture": "#0"},
+				"east": {"uv": [4, 2, 5, 15], "texture": "#0"},
+				"south": {"uv": [4, 2, 5, 15], "texture": "#0"},
+				"west": {"uv": [4, 2, 5, 15], "texture": "#0"},
+				"up": {"uv": [4, 2, 5, 3], "texture": "#0"},
+				"down": {"uv": [4, 14, 5, 15], "texture": "#0"}
+			}
+		},
+		{
+			"name": "huevo_cocido_4",
+			"from": [11, 1, 0],
+			"to": [12, 14, 1],
+			"faces": {
+				"north": {"uv": [12, 2, 11, 15], "texture": "#0"},
+				"east": {"uv": [11, 2, 12, 15], "texture": "#0"},
+				"south": {"uv": [11, 2, 12, 15], "texture": "#0"},
+				"west": {"uv": [11, 2, 12, 15], "texture": "#0"},
+				"up": {"uv": [11, 2, 12, 3], "texture": "#0"},
+				"down": {"uv": [11, 14, 12, 15], "texture": "#0"}
+			}
+		},
+		{
+			"name": "huevo_cocido_5",
+			"from": [3, 2, 0],
+			"to": [4, 12, 1],
+			"faces": {
+				"north": {"uv": [4, 4, 3, 14], "texture": "#0"},
+				"east": {"uv": [3, 4, 4, 14], "texture": "#0"},
+				"south": {"uv": [3, 4, 4, 14], "texture": "#0"},
+				"west": {"uv": [3, 4, 4, 14], "texture": "#0"},
+				"up": {"uv": [3, 4, 4, 5], "texture": "#0"},
+				"down": {"uv": [3, 13, 4, 14], "texture": "#0"}
+			}
+		},
+		{
+			"name": "huevo_cocido_6",
+			"from": [12, 2, 0],
+			"to": [13, 12, 1],
+			"faces": {
+				"north": {"uv": [13, 4, 12, 14], "texture": "#0"},
+				"east": {"uv": [12, 4, 13, 14], "texture": "#0"},
+				"south": {"uv": [12, 4, 13, 14], "texture": "#0"},
+				"west": {"uv": [12, 4, 13, 14], "texture": "#0"},
+				"up": {"uv": [12, 4, 13, 5], "texture": "#0"},
+				"down": {"uv": [12, 13, 13, 14], "texture": "#0"}
+			}
+		},
+		{
+			"name": "huevo_cocido_7",
+			"from": [2, 4, 0],
+			"to": [3, 10, 1],
+			"faces": {
+				"north": {"uv": [3, 6, 2, 12], "texture": "#0"},
+				"east": {"uv": [2, 6, 3, 12], "texture": "#0"},
+				"south": {"uv": [2, 6, 3, 12], "texture": "#0"},
+				"west": {"uv": [2, 6, 3, 12], "texture": "#0"},
+				"up": {"uv": [2, 6, 3, 7], "texture": "#0"},
+				"down": {"uv": [2, 11, 3, 12], "texture": "#0"}
+			}
+		},
+		{
+			"name": "huevo_cocido_8",
+			"from": [13, 4, 0],
+			"to": [14, 10, 1],
+			"faces": {
+				"north": {"uv": [14, 6, 13, 12], "texture": "#0"},
+				"east": {"uv": [13, 6, 14, 12], "texture": "#0"},
+				"south": {"uv": [13, 6, 14, 12], "texture": "#0"},
+				"west": {"uv": [13, 6, 14, 12], "texture": "#0"},
+				"up": {"uv": [13, 6, 14, 7], "texture": "#0"},
+				"down": {"uv": [13, 11, 14, 12], "texture": "#0"}
+			}
+		}
+	],
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, 3, 5.25],
+			"scale": [0.55, 0.55, 0.55]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, 3, 5.25],
+			"scale": [0.55, 0.55, 0.55]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, -90, 25],
+			"translation": [-2.87, 3.2, 1.13],
+			"scale": [0.68, 0.68, 0.68]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -90, 25],
+			"translation": [-5.37, 3.2, 1.13],
+			"scale": [0.68, 0.68, 0.68]
+		},
+		"ground": {
+			"translation": [0, 2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"gui": {
+			"scale": [0.79102, 0.82617, 1]
+		},
+		"fixed": {
+			"translation": [0, 0, 8]
+		}
+	},
+	"groups": [
+		{
+			"name": "huevo_cocido",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [0, 1, 2, 3, 4, 5, 6, 7, 8]
+		}
+	]
+}

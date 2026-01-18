@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "12"
+  ],
+  "key": {
+    "1": [
+      "minecraft:egg",
+      "minecraft:blue_egg",
+      "minecraft:brown_egg"
+    ],
+    "2": "minecraft:redstone"
+  },
+  "result": {
+    "id": "minecraft:stick",
+    "components": {
+      "minecraft:item_model": "template:omelet",
+      "minecraft:custom_name": {
+        "translate": "text.1",
+        "fallback": "omelette"
+      },
+      "minecraft:food": {
+        "nutrition": 3,
+        "saturation": 2
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 1,
+        "has_consume_particles": true
+      }
+    }
+  }
+}

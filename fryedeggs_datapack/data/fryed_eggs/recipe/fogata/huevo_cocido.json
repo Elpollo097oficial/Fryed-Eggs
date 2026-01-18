@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": [
+    "minecraft:egg",
+    "minecraft:blue_egg",
+    "brown_egg"
+  ],
+  "result": {
+    "id": "minecraft:stick",
+    "components": {
+      "item_model": "template:huevo_cocido",
+      "minecraft:custom_name": {
+        "translate": "text.8",
+        "fallback": "Huevo Cocido"
+      },
+      "minecraft:food": {
+        "nutrition": 3,
+        "saturation": 0.6,
+        "can_always_eat": true
+      },
+      "minecraft:consumable": {
+        "consume_seconds": 1,
+        "has_consume_particles": true
+      }
+    }
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}
